@@ -6,6 +6,7 @@ plugins {
 android {
     namespace = "com.deos.droidnix"
     compileSdk = 37
+    compileSdkExtension = 2
     ndkVersion = "28.2.13676358"
 
     defaultConfig {
