@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.22.1)
+project(droidnix LANGUAGES CXX)
+add_library(droidnix SHARED native-lib.cpp)
+find_library(log-lib log)
+target_link_libraries(droidnix ${log-lib})
+target_compile_features(droidnix PRIVATE cxx_std_17)
